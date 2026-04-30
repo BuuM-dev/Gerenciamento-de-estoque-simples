@@ -1,0 +1,47 @@
+body {
+    background-color: rgb(206, 206, 206);
+}
+h1 {
+    color: rgb(56, 56, 56);
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 100px;
+    text-align: center;
+}
+.buttons {
+    background-color: rgb(56, 56, 56);
+    font-family: "Oswald", Arial, sans-serif;
+    border-style: outset;
+    border-radius: 30px;
+    width: 50%;
+    height: 60px;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+#search{
+    width: 50%;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 20px;
+    border-style: inset;
+    display: block;
+    margin: 20px auto;
+}
+.submitbuttons {
+    background-color: rgb(56, 56, 56);
+    font-family: "Oswald", Arial, sans-serif;
+    border-style: outset;
+    border-radius: 30px;
+    width: 20%;
+    height: 40px;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    position: inherit;
+}
